@@ -8,10 +8,21 @@ This Wiki will include the basic **Shell** command and Installation of **Zsh**.
 
 Shell Command
 -------------
+##### Files and Directories
 
+These commands allow you to create directories and handle files.
 Here is a summary of some of the commands available. For more details refer to the manual page of each command. You can see these on-line by using the man command. Just type man followed by the name of the command you want to see.
 
 ![image](https://user-images.githubusercontent.com/52643844/76062482-5e5d1080-5fb8-11ea-9ea1-1308dcfc3327.png)
+
+#### File Editors
+
+Editors are used to create and amend files.
+
+![image](https://user-images.githubusercontent.com/52643844/76062642-a845f680-5fb8-11ea-843e-f5e1c99a9f04.png)
+
+
+####
 
 [List of shell command](https://docs.cs.cf.ac.uk/notes/linux-shell-commands/)
 
