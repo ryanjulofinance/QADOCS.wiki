@@ -1,3 +1,7 @@
+### Terminal
+
+Terminal is a program called a terminal emulator. This is a program that opens a window and lets you interact with the shell. There are a bunch of different terminal emulators you can use. Most Linux distributions supply several, such as: gnome-terminal, konsole, xterm, rxvt, kvt, nxterm, and eterm.
+
 ### SHELL
 
 Simply put, the shell is a program that takes commands from the keyboard and gives them to the operating system to perform. In the old days, it was the only user interface available on a Unix-like system such as Linux. Nowadays, we have graphical user interfaces (GUIs) in addition to command line interfaces (CLIs) such as the shell.
@@ -6,7 +10,6 @@ On most Linux systems a program called bash (which stands for Bourne Again SHell
 
 
 ### Notes
-
 
 * ZSH
 
@@ -20,5 +23,4 @@ On most Linux systems a program called bash (which stands for Bourne Again SHell
 * List of Shell Command
 
 [List of shell command](https://docs.cs.cf.ac.uk/notes/linux-shell-commands/)
-
 
