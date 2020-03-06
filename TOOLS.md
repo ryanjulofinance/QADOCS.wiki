@@ -20,7 +20,7 @@ Spelling correction and approximate completion: If you make a minor mistake typi
 Plugin and theme support: ZSH includes many different plugin frameworks
 Plugin and theme support is probably the coolest feature of ZSH and is what we’ll focus on here.
 
-###### Installation
+##### Installation
 
 [Installing ZSH in Windows](https://gist.github.com/derhuerst/12a1558a4b408b3b2b6e#file-windows-md) - How to install ZSH in Windows
 
