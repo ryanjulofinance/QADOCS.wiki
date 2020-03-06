@@ -15,11 +15,32 @@ Here is a summary of some of the commands available. For more details refer to t
 
 ![image](https://user-images.githubusercontent.com/52643844/76062482-5e5d1080-5fb8-11ea-9ea1-1308dcfc3327.png)
 
-#### File Editors
+##### File Editors
 
 Editors are used to create and amend files.
 
 ![image](https://user-images.githubusercontent.com/52643844/76062642-a845f680-5fb8-11ea-843e-f5e1c99a9f04.png)
+
+##### Manipulating data
+The contents of files can be compared and altered with the following commands.
+
+![image](https://user-images.githubusercontent.com/52643844/76062766-f22edc80-5fb8-11ea-9c2f-e5dea4350ae3.png)
+
+##### Compressed files
+Files may be compressed to save space. Compressed files can be created and examined.
+
+![image](https://user-images.githubusercontent.com/52643844/76062835-14285f00-5fb9-11ea-8bc8-5d0f1803ce4b.png)
+
+##### Status
+These commands list or alter information about the system.
+
+![image](https://user-images.githubusercontent.com/52643844/76062968-5356b000-5fb9-11ea-95f1-4b94af49f030.png)
+
+##### Networking
+These commands are used to send and receive files from Campus Linux hosts and from other hosts on JIPS and the Internet, that permit such connections, around the world.
+
+![image](https://user-images.githubusercontent.com/52643844/76063061-80a35e00-5fb9-11ea-9eb5-1c3fe933c45b.png)
+
 
 
 ####
