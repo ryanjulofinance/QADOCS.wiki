@@ -1,16 +1,24 @@
-### Terminal
-
-Terminal is a program called a terminal emulator. This is a program that opens a window and lets you interact with the shell. There are a bunch of different terminal emulators you can use. Most Linux distributions supply several, such as: gnome-terminal, konsole, xterm, rxvt, kvt, nxterm, and eterm.
-
 ### SHELL
 
 Simply put, the shell is a program that takes commands from the keyboard and gives them to the operating system to perform. In the old days, it was the only user interface available on a Unix-like system such as Linux. Nowadays, we have graphical user interfaces (GUIs) in addition to command line interfaces (CLIs) such as the shell.
 
 On most Linux systems a program called bash (which stands for Bourne Again SHell, an enhanced version of the original Unix shell program, sh, written by Steve Bourne) acts as the shell program. Besides bash, there are other shell programs that can be installed in a Linux system. These include: ksh, tcsh and zsh.
 
+#### Zsh
 
-### Notes
+##### What is Zsh? 
 
+ZSH, also called the Z shell, is an extended version of the Bourne Shell (sh), with plenty of new features, and support for plugins and themes. Since it’s based on the same shell as Bash, ZSH has many of the same features, and switching over is a breeze.
+
+##### Why use Zsh?
+
+ZSH has too many features to list here, some just minor improvements to Bash, but here are some of the major ones:
+
+Automatic cd: Just type the name of the directory
+Recursive path expansion: For example “/u/lo/b” expands to “/usr/local/bin”
+Spelling correction and approximate completion: If you make a minor mistake typing a directory name, ZSH will fix it for you
+Plugin and theme support: ZSH includes many different plugin frameworks
+Plugin and theme support is probably the coolest feature of ZSH and is what we’ll focus on here.
 * ZSH
 
 [Installing ZSH in Windows](https://gist.github.com/derhuerst/12a1558a4b408b3b2b6e#file-windows-md) - How to install ZSH in Windows
@@ -23,4 +31,5 @@ On most Linux systems a program called bash (which stands for Bourne Again SHell
 * List of Shell Command
 
 [List of shell command](https://docs.cs.cf.ac.uk/notes/linux-shell-commands/)
+
 
