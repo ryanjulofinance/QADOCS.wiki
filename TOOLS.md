@@ -4,7 +4,11 @@ Simply put, the shell is a program that takes commands from the keyboard and giv
 
 On most Linux systems a program called bash (which stands for Bourne Again SHell, an enhanced version of the original Unix shell program, sh, written by Steve Bourne) acts as the shell program. Besides bash, there are other shell programs that can be installed in a Linux system. These include: ksh, tcsh and zsh.
 
-I recommend to install ZSH for make your daily life in using shell much more easier and fun!.
+
+### Notes
+
+
+* ZSH
 
 [Installing ZSH in Windows](https://gist.github.com/derhuerst/12a1558a4b408b3b2b6e#file-windows-md) - How to install ZSH in Windows
 
@@ -12,5 +16,9 @@ I recommend to install ZSH for make your daily life in using shell much more eas
 
 [Installing in Mac OS](https://gist.github.com/derhuerst/12a1558a4b408b3b2b6e#file-mac-md
 ) - How to install ZSH in Mac OS
+
+* List of Shell Command
+
+[List of shell command](https://docs.cs.cf.ac.uk/notes/linux-shell-commands/)
 
 
